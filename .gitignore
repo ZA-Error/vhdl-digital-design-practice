@@ -1,0 +1,15 @@
+# Xilinx Vivado
+.Xil/
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# ModelSim
+transcript
+vsim.wlf
+work/
